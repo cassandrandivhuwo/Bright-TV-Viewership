@@ -30,8 +30,12 @@ Summary of results and links to dashboards:
 - Geographically Gauteng dominates (3,654 views), with the Northern Cape (230) and Free State (292) being the weakest regions.
 
 ### Dashboards Links:
-#### Google Looker Studio/ DataStudio: https://datastudio.google.com/s/nIKO7hwi2ww
-#### Lovable AI: https://bright-tv-viewership.lovable.app
+- Google Looker Studio/ DataStudio dashboard:
+https://datastudio.google.com/s/nIKO7hwi2ww
+
+- Loveble dashboard
+https://lovable.dev/projects/23dde24d-fa0b-4e82-8c83-afea8d451596
+
 
 ## Recommendations
 -  Air high-performing sports and music content on low-viewership days like Monday to lift engagement
